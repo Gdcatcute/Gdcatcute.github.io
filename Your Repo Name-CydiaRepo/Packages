@@ -1,0 +1,25 @@
+Package: com.ThePeaShooter.locktime8
+Name: Locktime8 (Locktime26 for iOS 8)
+Version: 1.2.0
+Architecture: iphoneos-arm
+Depends: mobilesubstrate, firmware (>= 5.0), com.groovycarrot.groovylock
+Filename: debs/com.ThePeaShooter.locktime8_v1.0.0_iphoneos-arm.2.deb
+Size: 20529000
+MD5sum: b01ed4cf2a7e2bc5658dcefd17189956
+SHA1: c6a816b99207a4fcfa87ff29ba9e9f1ea1c4ad56
+SHA256: 59ce6227aad6d93ce0a78f92bbdae7f86ae24abd32201587d77191df8ec52fcb
+Section: PeaTweaks
+Description: Locktime26 for iOS 8! (NEEDS GROOVYLOCK)
+
+Package: com.ThePeaShooter.LiquidASS
+Name: liquidassicons8
+Version: 1.0.0
+Architecture: iphoneos-arm
+Depends: mobilesubstrate, firmware (>= 5.0)
+Filename: debs/com.ThePeaShooter.LiquidASS_v1.0.0_iphoneos-arm.1.deb
+Size: 7341928
+MD5sum: 25c5ab51e63e5ac8f02bfe9c34274f2f
+SHA1: 9b4839baf4c7aac702ce3d5206ce72a1b820d93d
+SHA256: ec7761c312ff9894b0082915519caaca63076cb880caad082762395f05fd6438
+Section: PeaTweaks
+Description: Liquid glASS icons for iOS 8

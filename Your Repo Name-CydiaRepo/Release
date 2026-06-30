@@ -1,0 +1,20 @@
+Origin: Your Repo Name
+Label: Your Repo Name
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm
+Components: main
+Description: Static architecture manifest mapping suite indices.
+MD5Sum:
+ bfa59477d7c70954c377b57217b62f7c 960 Packages
+ bd7196b289304f867b5e9dc4da499d1b 520 Packages.gz
+ bd7196b289304f867b5e9dc4da499d1b 520 Packages.bz2
+SHA1:
+ caee96b6f52ab5975e8a6158a3cca60b47d75f83 960 Packages
+ b4dfe3b7bf72056b36c51c87ccac0f610d3e1b08 520 Packages.gz
+ b4dfe3b7bf72056b36c51c87ccac0f610d3e1b08 520 Packages.bz2
+SHA256:
+ 17bdbdac3f8e2f6c6e55f44e86ae5edcb6e968d84e6e8b70f58f8aa4e239f78c 960 Packages
+ 1a0dfa6eaae011ab8a3546e07d6be5c6b7cd0167dcb67acd257e9de298116664 520 Packages.gz
+ 1a0dfa6eaae011ab8a3546e07d6be5c6b7cd0167dcb67acd257e9de298116664 520 Packages.bz2
